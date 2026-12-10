@@ -12,15 +12,15 @@
 
 
 #accumulating values in a loop
-box_counts=[5, 10, 15, 20]
-total_apples=0
-large_boxes=0
-for count in box_counts:
-    total_apples+=count
-    if count>10:
-        large_boxes+=1
-        print("total apples:", total_apples)
-        print("large boxes:", large_boxes)
+# box_counts=[5, 10, 15, 20]
+# total_apples=0
+# large_boxes=0
+# for count in box_counts:
+#     total_apples+=count
+#     if count>10:
+#         large_boxes+=1
+#         print("total apples:", total_apples)
+#         print("large boxes:", large_boxes)
 
 
 # attempts=0
@@ -30,3 +30,7 @@ for count in box_counts:
 #         print("correct password")
 #     else:
 #         break
+
+for i in range(20):
+    print(i+1)
+    
